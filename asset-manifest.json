@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "//robot-management-app/static/css/main.cc6d6995.css",
-    "main.js": "//robot-management-app/static/js/main.e5fe838c.js",
-    "index.html": "//robot-management-app/index.html",
-    "main.cc6d6995.css.map": "//robot-management-app/static/css/main.cc6d6995.css.map",
-    "main.e5fe838c.js.map": "//robot-management-app/static/js/main.e5fe838c.js.map"
+    "main.css": "/robot-management-app/static/css/main.cc6d6995.css",
+    "main.js": "/robot-management-app/static/js/main.e5fe838c.js",
+    "index.html": "/robot-management-app/index.html",
+    "main.cc6d6995.css.map": "/robot-management-app/static/css/main.cc6d6995.css.map",
+    "main.e5fe838c.js.map": "/robot-management-app/static/js/main.e5fe838c.js.map"
   },
   "entrypoints": [
     "static/css/main.cc6d6995.css",
