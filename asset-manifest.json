@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/siva831997/robot-management-app/static/css/main.cc6d6995.css",
+    "main.js": "/siva831997/robot-management-app/static/js/main.e5fe838c.js",
+    "index.html": "/siva831997/robot-management-app/index.html",
+    "main.cc6d6995.css.map": "/siva831997/robot-management-app/static/css/main.cc6d6995.css.map",
+    "main.e5fe838c.js.map": "/siva831997/robot-management-app/static/js/main.e5fe838c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cc6d6995.css",
+    "static/js/main.e5fe838c.js"
+  ]
+}
